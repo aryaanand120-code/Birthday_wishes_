@@ -47,67 +47,67 @@ window.BIRTHDAY_CONFIG = {
       rotation: -2.5
     },
     {
-      image: "assets/images/maruti-memory-demo.png",
+      image: "assets/images/couple-memory-2.png",
       date: "Memory 02 • Thiruvananthapuram",
       caption: "Just an ordinary ride in a Maruti 800... little did we know. ♡",
       rotation: 2
     },
     {
-      image: "assets/images/couple-memory-2.png",
+      image: "assets/images/couple-memory-3.png",
       date: "Memory 03 • [Add Date]",
       caption: "Somewhere between conversations and quiet smiles. (Edit caption!)",
       rotation: -1.5
     },
     {
-      image: "assets/images/couple-memory-3.png",
+      image: "assets/images/couple-memory-4.png",
       date: "18 September 2024 • Early Morning",
       caption: "The morning I realised I had fallen completely in love with you. ♡",
       rotation: 3
     },
     {
-      image: "assets/images/couple-memory-4.png",
+      image: "assets/images/couple-memory-5.png",
       date: "Memory 05 • [Add Date]",
       caption: "My favourite view is still your smile. (Edit caption!)",
       rotation: -2
     },
     {
-      image: "assets/images/couple-memory-5.png",
+      image: "assets/images/couple-memory-6.png",
       date: "Memory 06 • [Add Date]",
       caption: "Appu being his cutest, most innocent self. (Edit caption!)",
       rotation: 1.8
     },
     {
-      image: "assets/images/couple-memory-6.png",
+      image: "assets/images/couple-memory-7.png",
       date: "Memory 07 • [Add Date]",
       caption: "You always find a way to make my little wishes come true. (Edit caption!)",
       rotation: -3
     },
     {
-      image: "assets/images/couple-memory-7.png",
+      image: "assets/images/couple-memory-8.png",
       date: "Memory 08 • [Add Date]",
       caption: "A moment I never want to forget. (Edit caption!)",
       rotation: 2.2
     },
     {
-      image: "assets/images/couple-memory-8.png",
+      image: "assets/images/couple-memory-9.png",
       date: "Memory 09 • [Add Date]",
       caption: "Laughing together until my cheeks hurt. (Edit caption!)",
       rotation: -1.2
     },
     {
-      image: "assets/images/couple-memory-9.png",
+      image: "assets/images/couple-memory-10.png",
       date: "Memory 10 • [Add Date]",
       caption: "Your safe, gentle presence means everything to me. (Edit caption!)",
       rotation: 2.6
     },
     {
-      image: "assets/images/couple-memory-10.png",
+      image: "assets/images/couple-memory-11.png",
       date: "Memory 11 • [Add Date]",
       caption: "2 years and 5 months of choosing each other. (Edit caption!)",
       rotation: -2.4
     },
     {
-      image: "assets/images/couple-memory-11.png",
+      image: "assets/images/couple-memory-12.png",
       date: "Memory 12 • 9 February 2027",
       caption: "Happy Birthday, My Darling Midhun! Here's to many more memories. ♡",
       rotation: 1.5
@@ -155,13 +155,13 @@ window.BIRTHDAY_CONFIG = {
     {
       title: "Chapter 4: Healing & Home",
       date: "2 Years & 5 Months",
-      image: "assets/images/couple-memory-1.png",
+      image: "assets/images/flipbook-demo-3.png",
       text: "You helped me heal from difficult times, stood by me, and made my wishes come true. You became part of who I am today."
     },
     {
       title: "Chapter 5: Happy Birthday, Darling",
       date: "9 February 2027",
-      image: "assets/images/birthday-finale-demo.png",
+      image: "assets/images/flipbook-demo-4.png",
       text: "Today is all about celebrating you, Midhun — my Appu, my Darling, my favourite person in the world. ♡"
     }
   ],
@@ -274,7 +274,7 @@ window.BIRTHDAY_CONFIG = {
       title: "Gift Two: A Special Photograph",
       type: "photo",
       image: "assets/images/gift-2-demo.png",
-      content: "A little surprise photo just for you! (Replace assets/images/gift-2-demo.png with your favourite photo!)"
+      content: "A cute little surprise photo just for you, Appu! ♡"
     },
     {
       id: 3,
