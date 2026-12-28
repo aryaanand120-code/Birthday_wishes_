@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday, My Darling Midhun ♡</title>
+  <meta name="description" content="A dreamy digital love letter, romantic scrapbook, and birthday surprise made especially for Midhun." />
+
+  <!-- Google Fonts: Elegant Serif, Handwritten Script, Clean Sans, and Malayalam -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Dancing+Script:wght@600;700&family=Noto+Sans+Malayalam:wght@400;500;600&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Floating Dreamy Background (with clickable hidden surprises) -->
+  <div id="floating-sky" class="floating-sky" aria-hidden="false"></div>
+
+  <!-- Confetti & Sparkle Celebration Canvas -->
+  <canvas id="celebration-canvas" class="celebration-canvas" aria-hidden="true"></canvas>
+
+  <!-- Hidden Surprise Toast Notification -->
+  <div id="surprise-toast" class="surprise-toast" role="status" aria-live="polite"></div>
+
+  <!-- Passcode Lock Screen (18092024) -->
+  <div id="passcode-overlay" class="passcode-overlay" role="dialog" aria-modal="true" aria-labelledby="passcode-title">
+    <div class="passcode-card glass-card">
+      <div class="passcode-lock-icon">🔐</div>
+      <h2 id="passcode-title" class="handwritten">For Midhun's Eyes Only ♡</h2>
+      <p class="muted-small">Enter our special date (DDMMYYYY) to unlock your birthday surprise.</p>
+      <div class="passcode-input-row">
+        <input id="passcode-input" type="password" inputmode="numeric" maxlength="8" placeholder="DDMMYYYY" aria-label="Passcode" />
+        <button id="passcode-submit" class="btn btn-primary" type="button">Unlock ♡</button>
+      </div>
+      <p id="passcode-error" class="passcode-error hidden">Oops! Try 18092024 (the morning I fell in love) ♡</p>
+      <p class="passcode-hint">Hint: 18 September 2024 → <code>18092024</code></p>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       SECTION 3: OPENING EXPERIENCE — A LETTER FOR DARLING
+       ===================================================================== -->
+  <div id="opening-overlay" class="opening-overlay" role="dialog" aria-modal="true" aria-labelledby="opening-title">
+    <div class="opening-sparkles" id="opening-sparkles"></div>
+    <div class="opening-card">
+      <p class="opening-tag">A Birthday Surprise for Midhun</p>
+      <h1 id="opening-title" class="handwritten opening-heading">Hey Darling... ♡</h1>
+      <p class="opening-sub">Something made with all my love is waiting inside.</p>
+
+      <div id="opening-envelope" class="envelope opening-envelope" tabindex="0" role="button" aria-label="Open envelope">
+        <div class="envelope-flap"></div>
+        <div class="envelope-pocket"></div>
+        <div class="wax-seal" aria-hidden="true">♡</div>
+        <div class="envelope-letter-preview">
+          <p class="handwritten">Happy Birthday, My Appu ♡</p>
+          <span>From an ordinary ride to my favourite forever...</span>
+        </div>
+      </div>
+
+      <p id="opening-welcome-msg" class="opening-welcome-msg hidden">
+        Welcome to our little world, Darling. Every section holds a piece of my heart for you. ♡
+      </p>
+
+      <button id="open-surprise-btn" class="btn btn-primary btn-glow" type="button">
+        Open Your Surprise ♡
+      </button>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       TOP NAVIGATION BAR
+       ===================================================================== -->
+  <header id="site-nav" class="site-nav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-brand handwritten">Midhun ♡</a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#love-story">Our Story</a>
+        <a href="#scrapbook">Scrapbook</a>
+        <a href="#love-letter">Letter</a>
+        <a href="#appu-corner">Appu Corner</a>
+        <a href="#surprises-hub">Surprises</a>
+        <a href="#finale">Birthday Cake</a>
+      </nav>
+      <div class="nav-actions">
+        <span id="explorer-badge" class="explorer-badge" title="Explore sections &amp; click floating hearts/stars!">
+          ✨ <span id="explorer-count">0</span>/8 Explored
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ===================================================================
+         SECTION 4: BIRTHDAY INTRODUCTION (HERO)
+         =================================================================== -->
+    <section id="hero" class="section hero-section reveal-section">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="pill-badge">🎂 9 February 2027 • 2 Years &amp; 5 Months of Us</span>
+          <h1 class="hero-title">Happy Birthday, <span class="handwritten accent-pink">My Darling! ♡</span></h1>
+          <p class="hero-subtitle">To the person who made ordinary moments feel extraordinary.</p>
+          <p class="hero-intro">
+            Dear <strong>Midhun</strong> (my sweetest <strong>Appu</strong>), I wanted to give you something
+            you can open whenever you want to feel how deeply you are loved. Explore every corner slowly —
+            there are letters, memories, and little hidden surprises waiting just for you.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#love-story" class="btn btn-primary">Start Our Story ♡</a>
+            <a href="#music-player" class="btn btn-soft">Play "Lover" 🎵</a>
+          </div>
+        </div>
+
+        <div class="hero-photo-wrap">
+          <div class="ribbon-bow" aria-hidden="true">🎀</div>
+          <div class="hero-photo-frame">
+            <img src="assets/images/hero-demo.png" alt="Dreamy birthday demo image for Midhun" class="hero-photo" />
+          </div>
+          <p class="photo-note">9 February 2027 • For My Favourite Person ♡</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 11 & 10: BIRTHDAY COUNTDOWN + MUSIC PLAYER
+         =================================================================== -->
+    <section class="section dual-widget-section reveal-section">
+      <div class="container dual-grid">
+        <!-- Birthday Countdown -->
+        <div id="countdown" class="glass-card countdown-card">
+          <span class="section-kicker">Counting Every Second</span>
+          <h2 class="card-title">Until Your Special Day ♡</h2>
+          <p class="muted-small">9 February 2027 • Asia/Kolkata (IST)</p>
+
+          <div id="countdown-grid" class="countdown-grid">
+            <div class="time-box">
+              <span id="cd-days" class="time-num">00</span>
+              <span class="time-label">Days</span>
+            </div>
+            <div class="time-box">
+              <span id="cd-hours" class="time-num">00</span>
+              <span class="time-label">Hours</span>
+            </div>
+            <div class="time-box">
+              <span id="cd-minutes" class="time-num">00</span>
+              <span class="time-label">Minutes</span>
+            </div>
+            <div class="time-box">
+              <span id="cd-seconds" class="time-num">00</span>
+              <span class="time-label">Seconds</span>
+            </div>
+          </div>
+
+          <div id="countdown-celebration" class="countdown-celebration hidden">
+            <h3>🎉 It's 9 February 2027 — Happy Birthday, Darling! ♡</h3>
+            <p>Today is all yours, Midhun. May every wish in your heart come true!</p>
+          </div>
+        </div>
+
+        <!-- Music Player -->
+        <div id="music-player" class="glass-card music-card">
+          <span class="section-kicker">Our Soundtrack</span>
+          <h2 class="card-title">Lover – Taylor Swift ♡</h2>
+          <div class="music-player-box">
+            <button id="music-play-btn" class="music-play-btn" type="button" aria-label="Play or pause Lover by Taylor Swift">
+              <span id="music-play-icon">▶</span>
+            </button>
+            <div class="music-meta">
+              <strong id="music-title">Lover</strong>
+              <span id="music-artist">Taylor Swift</span>
+              <div id="music-visualizer" class="music-visualizer" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="music-progress-wrap">
+            <input id="music-seek" type="range" min="0" max="100" value="0" aria-label="Song progress" />
+            <div class="music-time-row">
+              <span id="music-current">0:00</span>
+              <span id="music-duration">0:00</span>
+            </div>
+          </div>
+
+          <p id="music-status-note" class="music-status-note">
+            Click play to listen (add your authorised file at <code>assets/audio/lover.mp3</code>, or open officially below):
+          </p>
+          <div class="official-links">
+            <a id="spotify-link" href="https://open.spotify.com/track/1dGr1c8CrMLDpV6mPbImSI" target="_blank" rel="noopener noreferrer" class="btn btn-mini">Open on Spotify ↗</a>
+            <a id="youtube-link" href="https://www.youtube.com/watch?v=-BjZmE2gtdo" target="_blank" rel="noopener noreferrer" class="btn btn-mini">Listen on YouTube ↗</a>
+          </div>
+          <audio id="bg-audio" preload="metadata"></audio>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 5: OUR LOVE STORY — THE MARUTI 800 MEMORY
+         =================================================================== -->
+    <section id="love-story" class="section story-section reveal-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">How It All Began</span>
+          <h2 class="section-title handwritten">Little Did We Know... ♡</h2>
+          <p class="section-desc">From an ordinary drop in Thiruvananthapuram to the most important part of my life.</p>
+        </div>
+
+        <div class="story-layout">
+          <div class="story-timeline">
+            <article class="timeline-step">
+              <div class="timeline-dot">🚗</div>
+              <div class="timeline-content glass-card">
+                <span class="timeline-tag">Thiruvananthapuram • The Beginning</span>
+                <h3>An Ordinary Ride in a Maruti 800</h3>
+                <p>
+                  Our story didn't begin with a grand, planned date or dramatic fireworks. It started with a simple,
+                  ordinary ride and drop in a Maruti 800 in Thiruvananthapuram. At that moment, neither of us knew
+                  that ordinary drive was quietly rewriting our lives.
+                </p>
+              </div>
+            </article>
+
+            <article class="timeline-step">
+              <div class="timeline-dot">🌸</div>
+              <div class="timeline-content glass-card">
+                <span class="timeline-tag">Slowly, Gently</span>
+                <h3>Falling Without Even Realising</h3>
+                <p>
+                  Day by day, it was the way you treated me — your patience, your kindness, your gentle care —
+                  that drew my heart closer to yours. Nothing felt forced; we simply, gradually fell in love.
+                </p>
+              </div>
+            </article>
+
+            <article class="timeline-step timeline-highlight">
+              <div class="timeline-dot">💖</div>
+              <div class="timeline-content highlight-card">
+                <span class="timeline-tag">A Morning Etched Forever</span>
+                <h3>18 September 2024</h3>
+                <p>
+                  Early in the morning on <strong>18 September 2024</strong>, everything clicked softly in my heart.
+                  I realised I had fallen completely in love with you — mostly because of the way you treated me,
+                  listened to me, and made me feel safe.
+                </p>
+              </div>
+            </article>
+
+            <article class="timeline-step">
+              <div class="timeline-dot">🤍</div>
+              <div class="timeline-content glass-card">
+                <span class="timeline-tag">2 Years &amp; 5 Months (Dec 2026)</span>
+                <h3>Healing, Wishes &amp; Home</h3>
+                <p>
+                  You make my wishes come true, stand by me when things get hard, and helped me heal from painful
+                  emotional experiences and trauma. You aren't just someone I love — you have become a part of who I am today.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <aside class="story-photo-panel glass-card">
+            <div class="polaroid-featured">
+              <img src="assets/images/maruti-memory-demo.png" alt="Temporary placeholder for our Maruti 800 memory" />
+              <p class="polaroid-caption handwritten">Our Maruti 800 Memory ♡</p>
+              <span class="polaroid-subnote">Temporary placeholder — I will replace this with our real Maruti 800 photo!</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 6: OUR MEMORY SCRAPBOOK
+         =================================================================== -->
+    <section id="scrapbook" class="section scrapbook-section reveal-section" data-explore="scrapbook">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Polaroids &amp; Keepsakes</span>
+          <h2 class="section-title handwritten">Our Memory Scrapbook ♡</h2>
+          <p class="section-desc">Click any Polaroid to view it up close. Replace the demo photos in <code>assets/images/</code> anytime!</p>
+        </div>
+
+        <div id="scrapbook-grid" class="scrapbook-grid"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 7: A LETTER TO MY DARLING
+         =================================================================== -->
+    <section id="love-letter" class="section letter-section reveal-section" data-explore="letter">
+      <div class="container narrow-container">
+        <div class="section-header">
+          <span class="section-kicker">Sealed With Love</span>
+          <h2 class="section-title handwritten">To My Favourite Person...</h2>
+        </div>
+
+        <div class="letter-stage">
+          <div id="main-letter-envelope" class="envelope main-envelope" tabindex="0" role="button" aria-label="Open personal letter">
+            <div class="envelope-flap"></div>
+            <div class="envelope-pocket"></div>
+            <div class="wax-seal">♡</div>
+            <p class="envelope-prompt">Click to unseal my letter for you, Darling ♡</p>
+          </div>
+
+          <article id="main-letter-paper" class="letter-paper hidden" aria-live="polite">
+            <div class="letter-paper-header">
+              <span class="handwritten">My Dearest Midhun,</span>
+              <span>9 February 2027</span>
+            </div>
+            <div class="letter-body handwritten-body">
+              <p>
+                Ente Darling Appu, sometimes I still think back to that ordinary Maruti 800 drop in
+                Thiruvananthapuram and smile at how something so simple turned into the best thing in my life.
+                I never knew an everyday ride could lead me to my favourite person.
+              </p>
+              <p>
+                I love your smile, your eyes, your pure innocence, and even that little scar on your face from
+                your accident — every single part of you feels precious to me. More than anything, I fell in love
+                with you because of how gently and sincerely you treat me.
+              </p>
+              <p>
+                You make my little wishes come true without me even having to ask twice. Through my hardest
+                emotional moments and past trauma, you stayed patient, kind, and steady, helping me heal bit by
+                bit. Ente jeevithathile ettavum valiya sammadhanam nee aanu, Appu.
+              </p>
+              <p>
+                Thank you for being my safe place, my support, and my home. Happy Birthday, Midhun.
+                Njan ninne orupadu snehikkunnu — today and always. ♡
+              </p>
+            </div>
+
+            <div class="hidden-paragraph-wrap">
+              <button id="reveal-secret-para-btn" class="btn btn-soft" type="button">
+                Read One Last Secret Note ♡
+              </button>
+              <p id="secret-final-para" class="secret-final-para hidden">
+                P.S. Even if I had to live through every ordinary day all over again, I would still wait for that
+                Maruti 800 ride just to find my way back to you, Appu. Forever yours. ♡
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 8: REASONS WHY I LOVE YOU
+         =================================================================== -->
+    <section id="reasons" class="section reasons-section reveal-section" data-explore="reasons">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Click Each Heart to Reveal</span>
+          <h2 class="section-title handwritten">Little Things I Love About You ♡</h2>
+        </div>
+        <div id="reasons-grid" class="reasons-grid"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 9: THE APPU CORNER
+         =================================================================== -->
+    <section id="appu-corner" class="section appu-section reveal-section" data-explore="appu">
+      <div class="container">
+        <div class="appu-wrapper">
+          <div class="appu-header">
+            <span class="pill-badge">🍓 Playful Zone</span>
+            <h2 class="section-title handwritten">Welcome to Appu's Little World ♡</h2>
+            <p class="section-desc">A cute, bubbly corner dedicated purely to my adorable Appu!</p>
+          </div>
+
+          <div class="appu-grid">
+            <div class="appu-photo-card">
+              <img src="assets/images/appu-demo.png" alt="Cute Appu corner demo image" />
+              <p class="handwritten">Official Appu Appreciation Photo ♡</p>
+            </div>
+
+            <div class="appu-fun-panel">
+              <div class="appu-notes-list">
+                <div class="cute-note">☁️ <strong>Rule #1:</strong> Appu's smile is illegally cute.</div>
+                <div class="cute-note">🎀 <strong>Rule #2:</strong> Appu's innocence must be protected at all costs.</div>
+                <div class="cute-note">🚗 <strong>Rule #3:</strong> Maruti 800 VIP pass holder forever.</div>
+              </div>
+
+              <div class="appu-buttons">
+                <button id="appu-boop-btn" class="btn btn-primary" type="button">Send Appu a Kiss 😘</button>
+                <button id="appu-secret-btn" class="btn btn-soft" type="button">Appu's Secret Note 💌</button>
+                <button id="appu-hug-btn" class="btn btn-soft" type="button">Emergency Hug 🤍</button>
+              </div>
+              <p id="appu-output" class="appu-output" aria-live="polite">Click any button above for a cute Appu surprise! ♡</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SURPRISES HUB: SECTIONS 12–21
+         =================================================================== -->
+    <div id="surprises-hub">
+      <!-- SECTION 12: OPEN WHEN... LETTERS -->
+      <section id="open-when" class="section open-when-section reveal-section" data-explore="open-when">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">For Every Mood</span>
+            <h2 class="section-title handwritten">Open When You Need Me ♡</h2>
+            <p class="section-desc">Sealed little envelopes waiting for whenever you need me.</p>
+          </div>
+          <div id="open-when-grid" class="open-when-grid"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 13: SCRATCH-TO-REVEAL SURPRISES -->
+      <section id="scratch-cards" class="section scratch-section reveal-section" data-explore="scratch">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">Use Mouse or Finger</span>
+            <h2 class="section-title handwritten">Scratch-to-Reveal Surprises ✨</h2>
+            <p class="section-desc">Rub away the pink sparkle layer to uncover hidden notes and a photo!</p>
+          </div>
+          <div id="scratch-grid" class="scratch-grid"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 14: VIRTUAL JAR OF LOVE NOTES -->
+      <section id="love-jar" class="section jar-section reveal-section" data-explore="jar">
+        <div class="container narrow-container">
+          <div class="section-header">
+            <span class="section-kicker">Pick a Folded Note</span>
+            <h2 class="section-title handwritten">A Jar Full of Reasons Why I Love You</h2>
+            <p id="jar-counter" class="section-desc">0 of 10 notes discovered</p>
+          </div>
+
+          <div class="jar-stage glass-card">
+            <div id="jar-visual" class="jar-visual" role="button" tabindex="0" aria-label="Pull a love note from the jar">
+              <div class="jar-lid"></div>
+              <div class="jar-glass">
+                <div class="jar-notes-pile" id="jar-notes-pile">
+                  <span>💌</span><span>🩷</span><span>🌸</span><span>💌</span><span>✨</span>
+                  <span>🩷</span><span>💌</span><span>🌷</span><span>🩷</span><span>💌</span>
+                </div>
+              </div>
+              <span class="jar-label handwritten">Appu's Jar ♡</span>
+            </div>
+
+            <div class="jar-controls">
+              <button id="pull-note-btn" class="btn btn-primary" type="button">Pull Out a Note 💌</button>
+              <button id="reset-jar-btn" class="btn btn-mini hidden" type="button">Refill Jar</button>
+            </div>
+
+            <div id="jar-revealed-note" class="jar-revealed-note hidden" aria-live="polite">
+              <h3 id="jar-note-title" class="handwritten"></h3>
+              <p id="jar-note-text"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 15: MEMORY FLIPBOOK -->
+      <section id="flipbook" class="section flipbook-section reveal-section" data-explore="flipbook">
+        <div class="container narrow-container">
+          <div class="section-header">
+            <span class="section-kicker">Turn the Pages</span>
+            <h2 class="section-title handwritten">Our Story Flipbook 📖</h2>
+          </div>
+
+          <div class="flipbook-wrapper">
+            <div id="flipbook-book" class="flipbook-book">
+              <div class="flipbook-page" id="flipbook-page">
+                <div class="flipbook-photo-box">
+                  <img id="fb-img" src="assets/images/maruti-memory-demo.png" alt="Flipbook memory" />
+                </div>
+                <div class="flipbook-text-box">
+                  <span id="fb-date" class="timeline-tag"></span>
+                  <h3 id="fb-title" class="handwritten"></h3>
+                  <p id="fb-text"></p>
+                  <span class="flipbook-sticker" aria-hidden="true">🌸 ♡ ✨</span>
+                </div>
+              </div>
+            </div>
+            <div class="flipbook-controls">
+              <button id="fb-prev" class="btn btn-soft" type="button">← Previous</button>
+              <span id="fb-indicator" class="fb-indicator">Page 1 / 5</span>
+              <button id="fb-next" class="btn btn-primary" type="button">Next →</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 16 & 17: FUTURE SELVES TIME CAPSULE + PERSONAL VOICE MESSAGE -->
+      <section class="section dual-widget-section reveal-section">
+        <div class="container dual-grid">
+          <!-- Future Selves -->
+          <div id="future-letter" class="glass-card future-card">
+            <span class="section-kicker">Digital Time Capsule</span>
+            <h2 class="card-title handwritten">To Us, Five Years From Now...</h2>
+            <div class="capsule-dates">
+              <span>Written: <strong>December 2026</strong></span>
+              <span>Open Again: <strong>December 2031</strong></span>
+            </div>
+            <button id="open-capsule-btn" class="btn btn-soft" type="button">Open Time Capsule 💌</button>
+            <div id="capsule-content" class="capsule-content hidden">
+              <p>
+                Dear Future Midhun &amp; Me, I hope when you read this five years from now, you're still smiling
+                the same sweet smile and holding my hand just as tightly. No matter how much life changes,
+                thank you for choosing me every day since that ordinary Maruti 800 ride. (Edit this letter in <code>index.html</code>!) ♡
+              </p>
+            </div>
+          </div>
+
+          <!-- Personal Voice Message -->
+          <div id="voice-message" class="glass-card voice-card">
+            <span class="section-kicker">Hear My Voice</span>
+            <h2 class="card-title handwritten">If My Words Aren't Enough, Listen to Me...</h2>
+            <div class="voice-player-box">
+              <button id="voice-play-btn" class="music-play-btn" type="button" aria-label="Play or pause voice message">
+                <span id="voice-play-icon">🎙️</span>
+              </button>
+              <div class="voice-meta">
+                <strong>A Voice Note for Midhun</strong>
+                <div class="voice-wave" id="voice-wave" aria-hidden="true">
+                  <span></span><span></span><span></span><span></span><span></span>
+                </div>
+              </div>
+            </div>
+            <div class="music-progress-wrap">
+              <input id="voice-seek" type="range" min="0" max="100" value="0" aria-label="Voice note progress" />
+              <div class="music-time-row">
+                <span id="voice-current">0:00</span>
+                <span id="voice-duration">0:00</span>
+              </div>
+            </div>
+            <p id="voice-status-note" class="music-status-note">
+              Record your voice and save it as <code>assets/audio/voice-message.mp3</code> — no code edits needed!
+            </p>
+            <audio id="voice-audio" preload="metadata"></audio>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 18: THREE MYSTERY GIFTS -->
+      <section id="mystery-gifts" class="section gifts-section reveal-section" data-explore="gifts">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">Click Each Box to Unwrap</span>
+            <h2 class="section-title handwritten">Three Little Surprises for You... 🎁</h2>
+          </div>
+          <div id="gifts-grid" class="gifts-grid"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 20: HOW WELL DO YOU KNOW US? QUIZ -->
+      <section id="quiz" class="section quiz-section reveal-section" data-explore="quiz">
+        <div class="container narrow-container">
+          <div class="section-header">
+            <span class="section-kicker">A Little Game</span>
+            <h2 class="section-title handwritten">How Well Do You Know Us? ♡</h2>
+          </div>
+
+          <div id="quiz-box" class="glass-card quiz-box">
+            <div id="quiz-progress" class="quiz-progress">Question 1 of 6</div>
+            <h3 id="quiz-question" class="quiz-question"></h3>
+            <div id="quiz-options" class="quiz-options"></div>
+            <p id="quiz-feedback" class="quiz-feedback hidden"></p>
+            <button id="quiz-next-btn" class="btn btn-primary hidden" type="button">Next Question →</button>
+          </div>
+
+          <div id="quiz-result" class="glass-card quiz-result hidden">
+            <h3 id="quiz-score-heading" class="handwritten"></h3>
+            <p id="quiz-score-msg"></p>
+            <div class="secret-unlock-box">
+              ✨ <strong>Quiz Secret Unlocked:</strong> No matter the score, you already know the most important thing — my heart is completely yours, Appu! ♡
+            </div>
+            <button id="quiz-retry-btn" class="btn btn-soft" type="button">Play Again</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 21: OUR SPECIAL DATES CALENDAR -->
+      <section id="timeline-calendar" class="section calendar-section reveal-section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">Click Any Heart Date</span>
+            <h2 class="section-title handwritten">Our Little Timeline ♡</h2>
+          </div>
+
+          <div class="calendar-layout">
+            <div id="calendar-dates-list" class="calendar-dates-list"></div>
+            <div id="calendar-detail-card" class="glass-card calendar-detail-card">
+              <span id="cal-date-badge" class="pill-badge">Select a Date ♡</span>
+              <h3 id="cal-title" class="handwritten"></h3>
+              <p id="cal-desc"></p>
+              <img id="cal-img" class="cal-img hidden" src="" alt="Special date memory" />
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ===================================================================
+         EXTRAS: LOVE COUPONS, TVM MAP, CONSTELLATION, SPIN WHEEL & WISH BOX
+         =================================================================== -->
+    <section id="extras-hub" class="section extras-section reveal-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Extra Little Surprises</span>
+          <h2 class="section-title handwritten">More Love Just For You ♡</h2>
+        </div>
+
+        <!-- 1. Love Coupons -->
+        <div class="extra-block">
+          <h3 class="extra-subtitle handwritten">🎟️ Love Coupons (Click to Redeem!)</h3>
+          <div id="coupons-grid" class="coupons-grid"></div>
+        </div>
+
+        <!-- 2. TVM Memory Map & 3. 18 Sep 2024 Constellation -->
+        <div class="dual-grid extra-dual">
+          <div class="glass-card map-card">
+            <span class="section-kicker">Thiruvananthapuram</span>
+            <h3 class="card-title handwritten">Our Little Memory Map 📍</h3>
+            <div class="tvm-map" id="tvm-map">
+              <div class="map-road"></div>
+              <button type="button" class="map-pin" style="top: 24%; left: 22%;" data-pin="0">🚗 Maruti 800 Spot</button>
+              <button type="button" class="map-pin" style="top: 52%; left: 58%;" data-pin="1">☕ Favourite Hangout</button>
+              <button type="button" class="map-pin" style="top: 74%; left: 32%;" data-pin="2">🌅 Evening Drives</button>
+            </div>
+            <p id="map-pin-detail" class="map-pin-detail">Click any pin on the map to read the memory! ♡</p>
+          </div>
+
+          <div class="glass-card constellation-card">
+            <span class="section-kicker">18 September 2024 • Early Morning</span>
+            <h3 class="card-title handwritten">The Stars That Morning ✨</h3>
+            <div class="night-sky-box" id="night-sky-box">
+              <span class="sky-star" style="top:18%; left:20%;" title="Your Smile">✦</span>
+              <span class="sky-star" style="top:32%; left:48%;" title="Your Eyes">✦</span>
+              <span class="sky-star" style="top:22%; left:76%;" title="Your Innocence">✦</span>
+              <span class="sky-star" style="top:62%; left:34%;" title="Your Little Scar">✦</span>
+              <span class="sky-star" style="top:58%; left:68%;" title="The Way You Treat Me">✦</span>
+              <p class="sky-caption handwritten">"The morning I realised I had fallen in love with you." ♡</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Spin the Wheel & 5. Wish Box -->
+        <div class="dual-grid extra-dual">
+          <div class="glass-card wheel-card">
+            <span class="section-kicker">Birthday Date Picker</span>
+            <h3 class="card-title handwritten">What Should We Do Today? 🎡</h3>
+            <div class="wheel-wrap">
+              <div class="wheel-pointer">▼</div>
+              <canvas id="spin-wheel-canvas" width="260" height="260"></canvas>
+            </div>
+            <button id="spin-wheel-btn" class="btn btn-primary" type="button">Spin the Wheel! 🎡</button>
+            <p id="wheel-result" class="wheel-result">Spin to pick our birthday treat! ♡</p>
+          </div>
+
+          <div class="glass-card wishbox-card">
+            <span class="section-kicker">Your Turn, Darling</span>
+            <h3 class="card-title handwritten">Write a Reply or Wish to Me ✍️</h3>
+            <textarea id="wish-textarea" class="wish-textarea" rows="5" placeholder="Write your birthday wish or a little note for me here, Appu... ♡"></textarea>
+            <div class="wish-actions">
+              <button id="save-wish-btn" class="btn btn-primary" type="button">Save as Keepsake 💾</button>
+            </div>
+            <p id="wish-saved-msg" class="wish-saved-msg hidden">Saved! Screenshot or keep the downloaded note forever. ♡</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 19 & 23: INTERACTIVE BIRTHDAY CAKE & GRAND FINALE
+         =================================================================== -->
+    <section id="finale" class="section finale-section reveal-section">
+      <div class="container narrow-container">
+        <div class="section-header">
+          <span class="section-kicker">The Grand Finale</span>
+          <h2 class="section-title handwritten">Make a Wish, Darling! 🎂</h2>
+          <p class="section-desc">Click the candles (or the button below) to blow them out!</p>
+        </div>
+
+        <div class="cake-stage glass-card">
+          <div id="birthday-cake" class="birthday-cake" role="button" tabindex="0" aria-label="Blow out the birthday candles">
+            <div class="candles-row">
+              <div class="candle"><span class="flame"></span></div>
+              <div class="candle"><span class="flame"></span></div>
+              <div class="candle"><span class="flame"></span></div>
+            </div>
+            <div class="cake-top-icing"></div>
+            <div class="cake-tier cake-tier-top"></div>
+            <div class="cake-tier cake-tier-bottom">
+              <span class="cake-inscription handwritten">Happy Birthday Appu ♡</span>
+            </div>
+            <div class="cake-plate"></div>
+          </div>
+
+          <button id="blow-candles-btn" class="btn btn-primary btn-glow" type="button">
+            Make a Wish &amp; Blow Candles 🕯️
+          </button>
+
+          <div id="finale-reveal" class="finale-reveal hidden">
+            <h2 class="handwritten finale-heading">Happy Birthday, My Darling ♡</h2>
+            <div class="finale-photo-wrap">
+              <img src="assets/images/birthday-finale-demo.png" alt="Birthday finale celebration image" />
+            </div>
+            <p class="finale-message">
+              Thank you for being born, Midhun, and thank you for turning an ordinary ride in Thiruvananthapuram
+              into the most beautiful chapter of my life. I am endlessly grateful for your love, your smile, your
+              warmth, and the life we are building together.
+            </p>
+            <p class="finale-signature handwritten">Forever your girl, with all my love. ♡</p>
+            <button id="replay-confetti-btn" class="btn btn-soft" type="button">Celebrate Again 🎉</button>
+          </div>
+        </div>
+
+        <!-- Section 22: Explorer Grand Unlock -->
+        <div id="explorer-unlock-banner" class="explorer-unlock-banner hidden">
+          ✨ <strong>You explored all the main sections!</strong> Secret unlocked: Every single heart on this page carries a silent wish for your happiness, Appu. Happy Birthday! 💖
+        </div>
+        <!-- 4b. Cute Mini-Game: Protect Our Love! -->
+        <div class="extra-block" style="margin-top: 1.8rem;">
+          <div class="glass-card game-card">
+            <span class="section-kicker">Mini-Game</span>
+            <h3 class="card-title handwritten">Protect Our Love! 💘</h3>
+            <p class="muted-small">Tap/shoot the little troublemakers trying to disturb us! Reach <strong>10 points</strong> to win a bundle of roses!</p>
+            <div class="game-hud">
+              <span>Score: <strong id="love-game-score">0</strong> / 10</span>
+              <button id="love-game-start" class="btn btn-primary btn-mini" type="button">Start Game 🎯</button>
+            </div>
+            <div id="love-game-arena" class="love-game-arena">
+              <p class="game-placeholder-msg">Click "Start Game 🎯" to begin!</p>
+            </div>
+            <div id="love-game-reward" class="love-game-reward hidden">
+              <div class="rose-bundle">💐🌹🌹🌹🌹🌹</div>
+              <h4 class="handwritten">You Won a Bundle of Red Roses, Appu! ♡</h4>
+              <p>Nothing can ever come between us. Thank you for protecting our love! 🌹</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4c. Our Bucket List Together -->
+        <div class="extra-block" style="margin-top: 1.8rem;">
+          <div class="glass-card bucket-card">
+            <span class="section-kicker">Dreams &amp; Plans</span>
+            <h3 class="card-title handwritten">Our Bucket List Together 📝</h3>
+            <p class="muted-small">Check off our wishes, add new ones, or remove items anytime!</p>
+            <div class="bucket-input-row">
+              <input id="bucket-input" type="text" placeholder="Add a new wish together... ♡" aria-label="New bucket list item" />
+              <button id="bucket-add-btn" class="btn btn-primary btn-mini" type="button">Add +</button>
+            </div>
+            <ul id="bucket-list" class="bucket-list"></ul>
+          </div>
+        </div>
+
+        <!-- 5. Our Video Memories -->
+        <div class="extra-block" style="margin-top: 1.8rem;">
+          <h3 class="extra-subtitle handwritten">🎥 Our Video Memories</h3>
+          <p class="section-desc" style="text-align:center; margin-bottom:1rem;">
+            Drop your `.mp4` videos into <code>assets/videos/</code> named <code>memory-video-1.mp4</code> and <code>memory-video-2.mp4</code>!
+          </p>
+          <div class="videos-grid">
+            <div class="glass-card video-card">
+              <video controls preload="metadata" poster="assets/images/hero-demo.png">
+                <source src="assets/videos/memory-video-1.mp4" type="video/mp4" />
+                Your browser does not support video playback.
+              </video>
+              <p class="handwritten video-caption">Special Video #1 ♡</p>
+            </div>
+            <div class="glass-card video-card">
+              <video controls preload="metadata" poster="assets/images/birthday-finale-demo.png">
+                <source src="assets/videos/memory-video-2.mp4" type="video/mp4" />
+                Your browser does not support video playback.
+              </video>
+              <p class="handwritten video-caption">Special Video #2 ♡</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section forever-kunju-banner">
+      <div class="container">
+        <p class="handwritten forever-kunju-text">I love youu, I will be ur forever Kunju ♡</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Made with all my love for Midhun (Appu) • 9 February 2027 ♡</p>
+  </footer>
+
+  <!-- Modals: Scrapbook Lightbox & Open-When Letter Modal -->
+  <div id="lightbox-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card lightbox-card">
+      <button class="modal-close" type="button" data-close-modal aria-label="Close photo">✕</button>
+      <img id="lightbox-img" src="" alt="Expanded memory" />
+      <span id="lightbox-date" class="timeline-tag"></span>
+      <p id="lightbox-caption" class="handwritten"></p>
+    </div>
+  </div>
+
+  <div id="open-when-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Open When letter">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card letter-modal-card">
+      <button class="modal-close" type="button" data-close-modal aria-label="Close letter">✕</button>
+      <div class="letter-modal-heart">💌</div>
+      <h3 id="ow-modal-title" class="handwritten"></h3>
+      <p id="ow-modal-body"></p>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/countdown.js"></script>
+  <script src="js/memories.js"></script>
+  <script src="js/letters.js"></script>
+  <script src="js/surprises.js"></script>
+  <script src="js/media.js"></script>
+  <script src="js/extras.js"></script>
+</body>
+</html>
